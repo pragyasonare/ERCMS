@@ -1,0 +1,39 @@
+# Node / Frontend
+node_modules/
+Frontend/node_modules/
+Frontend/dist/
+dist/
+.vite/
+*.local
+
+# .NET / Backend
+Backend/bin/
+Backend/obj/
+bin/
+obj/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Database & Runtime files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Logs & Environment
+*.log
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.vscode/
+.idea/
+.vs/
+*.suo
+*.user
+Thumbs.db
+[Dd]esktop.ini
+.DS_Store

@@ -1,0 +1,6 @@
+@RiskCompliance.Api_HostAddress = http://localhost:5155
+
+GET {{RiskCompliance.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
